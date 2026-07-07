@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You Forever - Gift & Goods with Love</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap');
+    .font-title { font-family: 'Playfair Display', serif; }
+    .font-body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="font-body bg-[#fdf8f6] text-[#3d3d3d]">
+
+  <!-- Navbar -->
+  <header class="fixed w-full bg-white/80 backdrop-blur-md z-50 shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="font-title text-2xl text-[#c48b7b]">For You Forever</h1>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#about" class="hover:text-[#c48b7b]">Tentang</a>
+        <a href="#produk" class="hover:text-[#c48b7b]">Produk</a>
+        <a href="#kontak" class="hover:text-[#c48b7b]">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="pt-28 pb-20 text-center px-6 bg-gradient-to-b from-[#fdf8f6] to-white">
+    <h2 class="font-title text-4xl md:text-5xl mb-4">Gift & Goods with Love</h2>
+    <p class="text-gray-600 mb-8 max-w-xl mx-auto">Dibuat dengan hati, untuk kamu yang spesial. Forever and always 💌</p>
+    <div class="flex gap-4 justify-center">
+      <a href="https://instagram.com/usernamekamu" target="_blank" class="bg-[#c48b7b] text-white px-6 py-3 rounded-full hover:bg-[#a46f5f] transition">Shop via IG</a>
+      <a href="https://wa.me/628xxxxxxxxxx" target="_blank" class="border border-[#c48b7b] text-[#c48b7b] px-6 py-3 rounded-full hover:bg-[#c48b7b] hover:text-white transition">Chat WA</a>
+    </div>
+    <img src="https://via.placeholder.com/600x400.png?text=Foto+Produk+Utama" class="mt-10 rounded-2xl shadow-lg mx-auto" alt="Produk For You Forever">
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 px-6 max-w-4xl mx-auto text-center">
+    <h3 class="font-title text-3xl mb-4">Tentang Kami</h3>
+    <p class="text-gray-600 leading-relaxed">For You Forever lahir dari ide sederhana: bikin barang yang bisa bikin orang tersenyum tiap kali menerimanya. Setiap produk dikurasi dan dikemas dengan cinta, biar berasa "for you forever".</p>
+  </section>
+
+  <!-- Produk -->
+  <section id="produk" class="py-16 px-6 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="font-title text-3xl text-center mb-10">Produk Unggulan</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        
+        <div class="bg-[#fdf8f6] rounded-xl p-4 shadow-sm text-center">
+          <img src="https://via.placeholder.com/300.png?text=Produk+1" class="rounded-lg mb-3" alt="Produk 1">
+          <h4 class="font-medium">Gift Box A</h4>
+          <p class="text-sm text-gray-500">Rp 149.000</p>
+        </div>
+
+        <div class="bg-[#fdf8f6] rounded-xl p-4 shadow-sm text-center">
+          <img src="https://via.placeholder.com/300.png?text=Produk+2" class="rounded-lg mb-3" alt="Produk 2">
+          <h4 class="font-medium">Bouquet Mini</h4>
+          <p class="text-sm text-gray-500">Rp 89.000</p>
+        </div>
+
+        <div class="bg-[#fdf8f6] rounded-xl p-4 shadow-sm text-center">
+          <img src="https://via.placeholder.com/300.png?text=Produk+3" class="rounded-lg mb-3" alt="Produk 3">
+          <h4 class="font-medium">Custom Card</h4>
+          <p class="text-sm text-gray-500">Rp 25.000</p>
+        </div>
+
+        <div class="bg-[#fdf8f6] rounded-xl p-4 shadow-sm text-center">
+          <img src="https://via.placeholder.com/300.png?text=Produk+4" class="rounded-lg mb-3" alt="Produk 4">
+          <h4 class="font-medium">Hampers Set</h4>
+          <p class="text-sm text-gray-500">Rp 199.000</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimoni -->
+  <section class="py-16 px-6 max-w-4xl mx-auto text-center">
+    <h3 class="font-title text-3xl mb-8">Kata Mereka</h3>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white p-6 rounded-xl shadow-sm">
+        <p class="text-gray-600 italic">"Packingnya cantik banget dan cepet sampai. Love it!"</p>
+        <p class="mt-3 font-medium">@customer1</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-sm">
+        <p class="text-gray-600 italic">"Produknya sesuai foto, kualitasnya premium."</p>
+        <p class="mt-3 font-medium">@customer2</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="py-16 px-6 bg-[#c48b7b] text-white text-center">
+    <h3 class="font-title text-3xl mb-4">Order Sekarang</h3>
+    <p class="mb-6">Kepoin IG kami untuk katalog lengkap ya</p>
+    <div class="flex gap-4 justify-center">
+      <a href="https://instagram.com/foryou forever " target="_blank" class="bg-white text-[#c48b7b] px-6 py-3 rounded-full font-medium">Instagram</a>
+      <a href="https://wa.me/6288220706662" target="_blank" class="bg-white text-[#c48b7b] px-6 py-3 rounded-full font-medium">WhatsApp</a>
+    </div>
+    <p class="text-sm mt-8 opacity-80">Bandung, West Java © 2026 For You Forever</p>
+  </section>
+
+</body>
+</html>
